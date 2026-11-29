@@ -1,0 +1,8 @@
+# CPU part (merger, opponent-ID post-processing, final decision); versions we ran
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+# GPU part (E1, E2, E2Q, SE, OIDNN, movelik) additionally needs PyTorch:
+#   Windows RTX 50xx: pip install torch --index-url https://download.pytorch.org/whl/cu128
+#   Linux GTX 1080 Ti (Python 3.8): torch==2.4.1+cu118

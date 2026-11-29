@@ -1,0 +1,32 @@
+Third-party notice
+==================
+
+The weight files e2_model_final.pt, e2q_agg_e2_best.pt and e2q_agg_h_best.pt
+(distributed in this repository's Releases) contain parameters fine-tuned from
+the KataGo Human SL network b18c384nbt-humanv0 (KataGo v1.15.0 release).
+
+That network is distributed under the KataGo Neural Network License:
+https://katagotraining.org/network_license/
+
+    Copyright 2026 David J Wu ("lightvector").
+
+    Permission is hereby granted, free of charge, to any person obtaining a
+    copy of the neural net and training weight files, to use, copy, modify,
+    merge, publish, distribute, sublicense, and/or sell copies of them,
+    subject to the condition that the above copyright notice and this
+    permission notice shall be included in all copies or substantial portions.
+
+    THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+    THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE FILES OR THEIR USE.
+
+For the authoritative wording, see the URL above.
+
+tools/humansl.py imports modules from the KataGo source tree
+(https://github.com/lightvector/KataGo, MIT license); those files are not
+included here and must be downloaded separately.
+
+The Strength Estimator Go model se_go.pt (https://github.com/rlglab/strength-estimator)
+is GPL-3.0 and is not redistributed here.

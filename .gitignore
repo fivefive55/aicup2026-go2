@@ -1,0 +1,14 @@
+data/
+models/
+third_party/
+work/
+results/
+out/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.zip
+__pycache__/
+*.pyc
+.venv/
