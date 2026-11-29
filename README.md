@@ -51,7 +51,7 @@
 
 ### 1. 本人那一方的特徵（Windows GPU）
 
-1. E1：`python tools\humansl_extract.py --train data\training --tests data\tests --ckpt models\b18c384nbt-humanv0.ckpt --nproc 4` → `results\e1_features.npz`（驗證 50,000 盤＋正式測試 10,000 盤）。
+1. E1：`python tools\humansl_extract.py --train data\training --tests data\tests --ckpt models\b18c384nbt-humanv0.ckpt --nproc 4` → `results\e1_features.npz`（驗證 40,000 盤＋正式測試 10,000 盤）。
 2. E1MORE：同上，再加 `--work work\e1more --out results\e1more_features.npz --no-tests --exclude work\e1\games.csv --source ogs --per-rank 250 --seed 1`。
 3. E2：`python tools\e2_rank.py all --train data\training --tests data\tests --ckpt models\b18c384nbt-humanv0.ckpt --nproc 4` → `work\e2\model_final.pt`。
 4. E2Q：`python tools\e2q_rank.py all --work work\e2q --enc-dir work\e2\enc --games-csv work\e2\train_games.csv --e2-model work\e2\model_final.pt --e1-work work\e1 --train data\training --tests data\tests --ckpt models\b18c384nbt-humanv0.ckpt --out-prefix results\e2q_ --nproc 4` → `results\e2q_e2_features.npz`、`results\e2q_h_features.npz`（取第 2,000 步）。
